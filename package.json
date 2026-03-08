@@ -1,0 +1,35 @@
+{
+  "name": "okx-defi-command-center",
+  "version": "1.0.0",
+  "description": "OKX DeFi Command Center - Telegram Bot with OpenClaw OKX Skills Integration",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest"
+  },
+  "keywords": [
+    "okx",
+    "defi",
+    "telegram",
+    "bot",
+    "crypto",
+    "trading"
+  ],
+  "author": "Developer Agent",
+  "license": "MIT",
+  "dependencies": {
+    "telegraf": "^4.15.0",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.0",
+    "winston": "^3.11.0",
+    "node-cron": "^3.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0",
+    "jest": "^29.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
